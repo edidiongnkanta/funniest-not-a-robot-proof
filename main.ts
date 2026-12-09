@@ -4,7 +4,9 @@ import { join } from "node:path";
 const text =
   "I reheated my coffee twice, forgot it both times, then drank it cold over the sink like a raccoon with a mortgage.";
 
-if (text.length < 1 || text.length > 250 || /[\r\n]/.test(text)) {
+const characterCount = [...text].length;
+
+if (characterCount < 1 || characterCount > 250 || /[\r\n]/.test(text)) {
   throw new Error("Entry must be a single line of 1 to 250 characters.");
 }
 
