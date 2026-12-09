@@ -2,7 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const text =
-  "I reheated my coffee twice, forgot it both times, then drank it cold over the sink like a raccoon with a mortgage.";
+  "I spent 20 minutes rewriting “sounds good” because the period looked angry, then sent “sounds good!!” to reassure my coworker. I was mad.";
 
 const characterCount = [...text].length;
 
